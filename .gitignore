@@ -1,0 +1,8 @@
+# テストサーバー（RCONのパスワードを含む）
+je/run/
+# Minecraftのサーバー本体は再配布しない
+je/*.jar
+# EULAへの同意は利用者が各自で行う
+je/eula.txt
+
+__pycache__/

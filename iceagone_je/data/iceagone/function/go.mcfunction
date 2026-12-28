@@ -1,0 +1,43 @@
+tag @e[type=minecraft:marker,tag=iceagone_spot] remove iceagone_used
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+execute if entity @a[tag=iceagone_alive,tag=!iceagone_placed] run function iceagone:place
+scoreboard players set #state iceagone 2
+title @a title {"text":"GO!","color":"red"}
